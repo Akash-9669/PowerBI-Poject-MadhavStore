@@ -18,4 +18,4 @@ To design an interactive dashboard that presents sales performance, profit trend
 ## 🧑‍💻 Author
 **Akash Maity**  
 _Fresher aspiring Data Analyst_  
-[LinkedIn](#) | [Portfolio Website](#) *(Add links if available)*
+
